@@ -1,0 +1,10 @@
+*
+
+!*/
+
+!.gitignore
+!*.cpp
+!*.c
+!*.h
+!*.hpp
+!README.md
